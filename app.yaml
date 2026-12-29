@@ -1,0 +1,8 @@
+command: ['npm', 'run', 'start']
+env:
+  - name: LAKEBASE_ENDPOINT
+    valueFrom: postgres
+  - name: DATABRICKS_CHAT_ENDPOINT
+    valueFrom: chat-model
+  - name: DATABRICKS_EMBEDDING_ENDPOINT
+    valueFrom: embedding-model
